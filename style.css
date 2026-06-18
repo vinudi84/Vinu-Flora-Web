@@ -1598,3 +1598,41 @@ footer {
         margin-left: 0;
     }
 }
+/* ඔබේ දැනට පවතින අනෙකුත් CSS කේත ටික... */
+.admin-header-bar { ... }
+.admin-wrapper { ... }
+
+/* දැන් අලුතින් එකතු කරන කාඩ්පත් සඳහා CSS */
+.dashboard-cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    flex: 1;
+    padding: 30px;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card i {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.card p {
+    font-size: 24px;
+    font-weight: bold;
+}
